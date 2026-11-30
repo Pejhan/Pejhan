@@ -18,7 +18,8 @@ permalink: /blog/
 <section class="shell blog-archive archive" aria-labelledby="articles-title">
   <h2 class="visually-hidden" id="articles-title">All blog posts</h2>
   <div class="blog-list">
-    {% for post in site.posts %}
+    {% assign blog_posts = site.posts | concat: site.data.external_posts | sort: 'date' | reverse %}
+    {% for post in blog_posts %}
     {% include blog-card.html %}
     {% endfor %}
   </div>

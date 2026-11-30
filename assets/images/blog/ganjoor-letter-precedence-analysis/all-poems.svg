@@ -1,0 +1,430 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="215.4 130.0 1323.8 1540.0" style="width:100%;height:100%;display:block;overflow:hidden" aria-labelledby="title description" role="img">
+<title id="title">Ganjoor-LetterPrecedenceAnalysis — all poems</title>
+<desc id="description">For each Persian letter, an arrow points to its most common next letter in the Ganjoor poetry corpus. All arrows have the same teal color. Five equal bands of the displayed probability range control line thickness and arrowhead size, from thin for the lowest to thick for the highest probability.</desc>
+<rect width="1800" height="1800" fill="transparent" />
+<style>:root{--ink:#232b29;--muted:#64716d;--accent:#147a72;--body-font:sans-serif;--heading-font:sans-serif;--persian-font:sans-serif;background:#f3f6f2}text{font-family:var(--body-font)}.title{font-family:var(--heading-font);font-size:38px;font-weight:500;fill:var(--ink)}.subtitle{font-size:20px;fill:var(--muted)}.node{font-family:var(--persian-font);font-size:39px;fill:var(--ink)}.cycle-node{font-family:var(--persian-font);font-size:57px;font-weight:600;fill:var(--ink)}.footer{font-size:18px;fill:var(--muted)}.edge{cursor:help;outline:none}.edge-line{stroke:var(--accent)}.marker-arrow,.legend-arrow{fill:var(--accent)}.edge:hover .edge-line,.edge:focus .edge-line{filter:drop-shadow(0 0 4px var(--accent-soft))}.tooltip-surface{fill:var(--paper);stroke:var(--line)}.tooltip-heading{font-family:var(--persian-font);font-size:24px;font-weight:600;fill:var(--accent)}.tooltip-word{font-family:var(--persian-font);font-size:23px;fill:var(--ink)}.tooltip-caption,.tooltip-count{font-size:17px;fill:var(--muted)}</style>
+<defs><marker id="edge-arrow-0" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-1" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-2" markerWidth="16" markerHeight="16" refX="3" refY="8.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L16,8.0 L0,16 z" fill="#147a72" /></marker><marker id="edge-arrow-3" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-4" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-5" markerWidth="20" markerHeight="20" refX="3" refY="10.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L20,10.0 L0,20 z" fill="#147a72" /></marker><marker id="edge-arrow-6" markerWidth="24" markerHeight="24" refX="3" refY="12.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L24,12.0 L0,24 z" fill="#147a72" /></marker><marker id="edge-arrow-7" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-8" markerWidth="20" markerHeight="20" refX="3" refY="10.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L20,10.0 L0,20 z" fill="#147a72" /></marker><marker id="edge-arrow-9" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-10" markerWidth="16" markerHeight="16" refX="3" refY="8.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L16,8.0 L0,16 z" fill="#147a72" /></marker><marker id="edge-arrow-11" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-12" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-13" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-14" markerWidth="24" markerHeight="24" refX="3" refY="12.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L24,12.0 L0,24 z" fill="#147a72" /></marker><marker id="edge-arrow-15" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-16" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-17" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-18" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-19" markerWidth="16" markerHeight="16" refX="3" refY="8.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L16,8.0 L0,16 z" fill="#147a72" /></marker><marker id="edge-arrow-20" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-21" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-22" markerWidth="20" markerHeight="20" refX="3" refY="10.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L20,10.0 L0,20 z" fill="#147a72" /></marker><marker id="edge-arrow-23" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-24" markerWidth="16" markerHeight="16" refX="3" refY="8.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L16,8.0 L0,16 z" fill="#147a72" /></marker><marker id="edge-arrow-25" markerWidth="20" markerHeight="20" refX="3" refY="10.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L20,10.0 L0,20 z" fill="#147a72" /></marker><marker id="edge-arrow-26" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-27" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-28" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-29" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker><marker id="edge-arrow-30" markerWidth="12" markerHeight="12" refX="3" refY="6.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L12,6.0 L0,12 z" fill="#147a72" /></marker><marker id="edge-arrow-31" markerWidth="8" markerHeight="8" refX="3" refY="4.0" orient="auto" markerUnits="userSpaceOnUse"><path class="marker-arrow" d="M0,0 L8,4.0 L0,8 z" fill="#147a72" /></marker></defs>
+<g id="letter-diagram">
+<g class="edge"><title>ب → ا · 19.4%
+Top words · pair occurrences
+1. با (133,957)
+2. باشد (65,242)
+3. باز (39,686)
+4. باد (36,367)
+5. بار (20,555)
+6. باید (18,984)
+7. زبان (17,081)
+8. نباشد (15,092)
+9. باغ (14,129)
+10. باده (11,950)</title><path d="M 1303.1,1265.1 L 981.9,1149.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1303.1,1265.1 L 981.9,1149.5" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-1)" pointer-events="none" /></g>
+<g class="edge"><title>پ → ی · 27.9%
+Top words · pair occurrences
+1. پیش (45,989)
+2. پی (18,486)
+3. پیر (10,698)
+4. پیدا (9,127)
+5. پیوسته (4,824)
+6. پیل (2,988)
+7. پیری (2,913)
+8. پیکر (2,743)
+9. پیوند (2,396)
+10. پیرهن (2,372)</title><path d="M 1440.4,685.0 L 1352.0,847.8" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1440.4,685.0 L 1352.0,847.8" fill="none" stroke="#147a72" stroke-width="6" stroke-linecap="round" marker-end="url(#edge-arrow-2)" pointer-events="none" /></g>
+<g class="edge"><title>ت → و · 21.1%
+Top words · pair occurrences
+1. تو (335,242)
+2. نتوان (9,722)
+3. توان (9,680)
+4. تویی (8,979)
+5. توست (5,392)
+6. توبه (4,759)
+7. تواند (4,573)
+8. توام (4,528)
+9. توحید (2,841)
+10. نتواند (2,721)</title><path d="M 830.0,391.7 L 936.8,518.0" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 830.0,391.7 L 936.8,518.0" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-3)" pointer-events="none" /></g>
+<g class="edge"><title>ث → ا · 23.1%
+Top words · pair occurrences
+1. مثال (2,854)
+2. نثار (2,513)
+3. اثار (2,110)
+4. ثابت (1,435)
+5. ثانی (1,024)
+6. امثال (715)
+7. ایثار (624)
+8. تمثال (515)
+9. حادثات (419)
+10. وثاق (302)</title><path d="M 1242.9,1324.6 L 974.7,1164.6" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1242.9,1324.6 L 974.7,1164.6" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-4)" pointer-events="none" /></g>
+<g class="edge"><title>ج → ا · 33.3%
+Top words · pair occurrences
+1. جان (80,440)
+2. جای (21,497)
+3. کجا (17,100)
+4. جام (13,868)
+5. اینجا (13,546)
+6. جا (13,475)
+7. انجا (10,572)
+8. جانان (6,743)
+9. جامه (6,605)
+10. جایی (4,840)</title><path d="M 1174.4,1373.4 L 969.8,1184.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1174.4,1373.4 L 969.8,1184.5" fill="none" stroke="#147a72" stroke-width="8" stroke-linecap="round" marker-end="url(#edge-arrow-5)" pointer-events="none" /></g>
+<g class="edge"><title>چ → و · 39.5%
+Top words · pair occurrences
+1. چون (165,916)
+2. چو (142,168)
+3. همچو (21,621)
+4. همچون (6,693)
+5. چوگان (1,786)
+6. چوب (1,743)
+7. چونکه (1,732)
+8. بیچون (771)
+9. چونک (742)
+10. چونی (681)</title><path d="M 1056.1,413.1 L 987.3,506.8" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1056.1,413.1 L 987.3,506.8" fill="none" stroke="#147a72" stroke-width="10" stroke-linecap="round" marker-end="url(#edge-arrow-6)" pointer-events="none" /></g>
+<g class="edge"><title>ح → ا · 13.1%
+Top words · pair occurrences
+1. حال (18,248)
+2. حاصل (7,644)
+3. حاجت (4,077)
+4. اصحاب (2,473)
+5. حالی (2,217)
+6. محال (2,185)
+7. حاضر (2,031)
+8. حالت (1,948)
+9. سحاب (1,735)
+10. امتحان (1,477)</title><path d="M 1099.4,1410.6 L 947.0,1188.4" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1099.4,1410.6 L 947.0,1188.4" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-7)" pointer-events="none" /></g>
+<g class="edge"><title>خ → و · 34.8%
+Top words · pair occurrences
+1. خود (93,388)
+2. خویش (48,240)
+3. خون (34,833)
+4. خوش (22,784)
+5. خورشید (15,817)
+6. خواب (14,947)
+7. خواهد (14,727)
+8. خواهی (10,627)
+9. خویشتن (10,294)
+10. خورد (7,717)</title><path d="M 1201.2,477.9 L 1000.9,533.2" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1201.2,477.9 L 1000.9,533.2" fill="none" stroke="#147a72" stroke-width="8" stroke-linecap="round" marker-end="url(#edge-arrow-8)" pointer-events="none" /></g>
+<g class="edge"><title>ذ → ا · 29.1%
+Top words · pair occurrences
+1. ذات (7,458)
+2. اذا (4,739)
+3. عذاب (3,999)
+4. هذا (3,714)
+5. بگذار (2,165)
+6. گذار (1,761)
+7. گذارد (1,016)
+8. گذاشت (998)
+9. فاذا (950)
+10. مگذار (943)</title><path d="M 1020.0,1435.5 L 932.3,1205.1" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1020.0,1435.5 L 932.3,1205.1" fill="none" stroke="#147a72" stroke-width="6" stroke-linecap="round" marker-end="url(#edge-arrow-10)" pointer-events="none" /></g>
+<g class="edge"><title>ز → ی · 17.8%
+Top words · pair occurrences
+1. زین (20,765)
+2. زیر (17,168)
+3. ازین (17,151)
+4. روزی (13,072)
+5. چیزی (8,269)
+6. عزیز (3,951)
+7. زیرا (3,486)
+8. بازی (3,436)
+9. زیان (3,192)
+10. زیبا (2,036)</title><path d="M 1473.0,1057.5 L 1352.7,906.3" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1473.0,1057.5 L 1352.7,906.3" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-12)" pointer-events="none" /></g>
+<g class="edge"><title>ژ → گ · 22.4%
+Top words · pair occurrences
+1. مژگان (4,562)
+2. مژگانش (257)
+3. واژگون (205)
+4. مژگانم (142)
+5. مژگانت (141)
+6. مژگانی (110)
+7. باژگونه (82)
+8. بمژگان (57)
+9. باژگون (46)
+10. ویژگان (42)</title><path d="M 395.3,657.3 L 496.4,709.9" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 395.3,657.3 L 496.4,709.9" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-13)" pointer-events="none" /></g>
+<g class="edge"><title>س → ت · 43.4%
+Top words · pair occurrences
+1. است (255,988)
+2. نیست (86,219)
+3. دست (61,322)
+4. هست (32,380)
+5. دوست (20,188)
+6. اوست (15,594)
+7. راست (15,304)
+8. مست (12,525)
+9. چیست (10,912)
+10. بسته (10,905)</title><path d="M 692.3,244.6 L 780.8,337.8" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 692.3,244.6 L 780.8,337.8" fill="none" stroke="#147a72" stroke-width="10" stroke-linecap="round" marker-end="url(#edge-arrow-14)" pointer-events="none" /></g>
+<g class="edge"><title>ش → ا · 14.5%
+Top words · pair occurrences
+1. ایشان (35,695)
+2. شاه (28,661)
+3. نشان (9,683)
+4. شاد (6,603)
+5. شاخ (6,579)
+6. شادی (6,431)
+7. شام (5,452)
+8. پریشان (4,372)
+9. شاهی (4,110)
+10. شاید (4,044)</title><path d="M 938.0,1447.7 L 909.6,1202.4" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 938.0,1447.7 L 909.6,1202.4" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-15)" pointer-events="none" /></g>
+<g class="edge"><title>ص → د · 14.4%
+Top words · pair occurrences
+1. صد (28,239)
+2. قصد (3,585)
+3. صدف (3,474)
+4. صدق (3,270)
+5. صدر (3,056)
+6. مقصد (1,154)
+7. صدا (992)
+8. بصد (958)
+9. صدای (926)
+10. قاصد (915)</title><path d="M 700.1,623.8 L 857.6,699.6" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 700.1,623.8 L 857.6,699.6" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-16)" pointer-events="none" /></g>
+<g class="edge"><title>ض → ا · 20.1%
+Top words · pair occurrences
+1. قضا (5,245)
+2. رضا (2,394)
+3. رضای (1,438)
+4. ضایع (1,108)
+5. قضای (785)
+6. فضای (764)
+7. بیضا (659)
+8. اعضا (608)
+9. رمضان (583)
+10. فضایل (541)</title><path d="M 855.2,1447.1 L 888.2,1206.2" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 855.2,1447.1 L 888.2,1206.2" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-17)" pointer-events="none" /></g>
+<g class="edge"><title>ط → ا · 21.3%
+Top words · pair occurrences
+1. سلطان (7,681)
+2. طاعت (4,306)
+3. طالب (4,186)
+4. خطا (3,064)
+5. طاقت (2,705)
+6. طالع (2,637)
+7. طاق (2,534)
+8. شیطان (2,257)
+9. عطا (2,138)
+10. خطاب (2,093)</title><path d="M 773.3,1433.9 L 867.4,1200.7" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 773.3,1433.9 L 867.4,1200.7" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-18)" pointer-events="none" /></g>
+<g class="edge"><title>ظ → ر · 30.6%
+Top words · pair occurrences
+1. نظر (18,305)
+2. نظری (1,761)
+3. منظر (915)
+4. منتظر (849)
+5. نظرم (560)
+6. ناظر (517)
+7. ظرف (481)
+8. نظرش (364)
+9. نظرها (358)
+10. نظرت (306)</title><path d="M 508.8,968.4 L 646.7,933.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 508.8,968.4 L 646.7,933.5" fill="none" stroke="#147a72" stroke-width="6" stroke-linecap="round" marker-end="url(#edge-arrow-19)" pointer-events="none" /></g>
+<g class="edge"><title>ع → ا · 16.3%
+Top words · pair occurrences
+1. عالم (31,131)
+2. عاشق (11,949)
+3. تعالی (10,937)
+4. عاشقان (5,768)
+5. دعا (4,614)
+6. سعادت (3,573)
+7. عاقبت (3,502)
+8. عالمی (3,095)
+9. عاشقی (2,869)
+10. معانی (2,835)</title><path d="M 694.2,1408.0 L 851.7,1187.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 694.2,1408.0 L 851.7,1187.5" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-20)" pointer-events="none" /></g>
+<g class="edge"><title>غ → م · 22.4%
+Top words · pair occurrences
+1. غم (34,835)
+2. غمزه (4,012)
+3. غمت (3,555)
+4. نغمه (2,669)
+5. پیغمبر (1,958)
+6. غمی (1,661)
+7. غمش (1,516)
+8. غمگین (1,066)
+9. یغما (807)
+10. غمم (751)</title><path d="M 351.7,1361.6 L 440.5,1290.1" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 351.7,1361.6 L 440.5,1290.1" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-21)" pointer-events="none" /></g>
+<g class="edge"><title>ف → ت · 35.4%
+Top words · pair occurrences
+1. گفت (81,457)
+2. رفت (17,990)
+3. افتاب (16,180)
+4. گرفت (13,079)
+5. گفتم (11,928)
+6. یافت (10,161)
+7. گفتند (8,682)
+8. افتاد (7,866)
+9. گفته (7,003)
+10. گفتی (6,998)</title><path d="M 888.8,213.5 L 831.7,333.0" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 888.8,213.5 L 831.7,333.0" fill="none" stroke="#147a72" stroke-width="8" stroke-linecap="round" marker-end="url(#edge-arrow-22)" pointer-events="none" /></g>
+<g class="edge"><title>ق → ا · 16.2%
+Top words · pair occurrences
+1. قال (13,603)
+2. مقام (6,106)
+3. عاشقان (5,768)
+4. قامت (3,312)
+5. بقا (3,079)
+6. نقاب (2,826)
+7. فقال (2,460)
+8. قالوا (1,595)
+9. قافله (1,437)
+10. خاقان (1,396)</title><path d="M 619.6,1369.8 L 838.0,1175.2" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 619.6,1369.8 L 838.0,1175.2" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-23)" pointer-events="none" /></g>
+<g class="edge"><title>ک → ه · 29.8%
+Top words · pair occurrences
+1. که (637,403)
+2. انکه (20,407)
+3. هرکه (6,213)
+4. زانکه (5,757)
+5. چنانکه (4,758)
+6. بلکه (3,636)
+7. اینکه (2,900)
+8. بسکه (2,541)
+9. کهن (2,401)
+10. چونکه (1,732)</title><path d="M 288.0,1267.9 L 383.6,1213.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 288.0,1267.9 L 383.6,1213.5" fill="none" stroke="#147a72" stroke-width="6" stroke-linecap="round" marker-end="url(#edge-arrow-24)" pointer-events="none" /></g>
+<g class="edge"><title>گ → ر · 34.0%
+Top words · pair occurrences
+1. گر (76,621)
+2. اگر (72,243)
+3. دگر (22,816)
+4. گردد (22,768)
+5. دیگر (22,245)
+6. گرد (19,122)
+7. مگر (19,066)
+8. گرفت (13,079)
+9. گرچه (10,957)
+10. گردون (9,322)</title><path d="M 544.7,745.5 L 660.8,875.9" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 544.7,745.5 L 660.8,875.9" fill="none" stroke="#147a72" stroke-width="8" stroke-linecap="round" marker-end="url(#edge-arrow-25)" pointer-events="none" /></g>
+<g class="edge"><title>ل → ا · 15.9%
+Top words · pair occurrences
+1. لا (19,637)
+2. الا (11,501)
+3. لاله (9,641)
+4. بلا (6,484)
+5. بالا (4,542)
+6. الارض (3,451)
+7. غلام (3,266)
+8. هلاک (3,242)
+9. السلام (2,990)
+10. الاسلام (2,916)</title><path d="M 551.7,1320.0 L 828.0,1161.3" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 551.7,1320.0 L 828.0,1161.3" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-26)" pointer-events="none" /></g>
+<g class="edge"><title>م → ا · 18.4%
+Top words · pair occurrences
+1. ما (124,624)
+2. ماه (20,868)
+3. شما (15,182)
+4. اسمان (14,310)
+5. زمان (13,995)
+6. اما (11,485)
+7. ماند (10,774)
+8. همان (9,655)
+9. جمال (8,424)
+10. تمام (7,799)</title><path d="M 492.3,1259.7 L 821.5,1146.9" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 492.3,1259.7 L 821.5,1146.9" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-27)" pointer-events="none" /></g>
+<g class="edge"><title>و → د · 15.6%
+Top words · pair occurrences
+1. بود (148,287)
+2. خود (93,388)
+3. شود (53,327)
+4. نبود (22,200)
+5. رود (9,893)
+6. وجود (9,497)
+7. بودی (8,567)
+8. نمود (7,216)
+9. نشود (6,184)
+10. سود (5,847)</title><path d="M 951.1,569.3 L 915.1,675.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 951.1,569.3 L 915.1,675.5" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-29)" pointer-events="none" /></g>
+<g class="edge"><title>ه → ا · 22.9%
+Top words · pair occurrences
+1. جهان (52,057)
+2. ها (9,929)
+3. بهار (9,177)
+4. نهان (9,047)
+5. های (8,086)
+6. نهاد (7,858)
+7. پنهان (6,877)
+8. دهان (6,243)
+9. نهاده (4,439)
+10. تنها (3,998)</title><path d="M 443.2,1190.3 L 814.0,1133.2" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 443.2,1190.3 L 814.0,1133.2" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-30)" pointer-events="none" /></g>
+<g class="edge"><title>ی → ن · 17.5%
+Top words · pair occurrences
+1. این (192,935)
+2. چنین (27,033)
+3. زمین (24,325)
+4. زین (20,765)
+5. دین (20,152)
+6. ازین (17,151)
+7. درین (15,170)
+8. اینجا (13,546)
+9. بدین (12,269)
+10. سینه (11,376)</title><path d="M 1307.7,886.3 L 1146.4,912.5" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1307.7,886.3 L 1146.4,912.5" fill="none" stroke="#147a72" stroke-width="2" stroke-linecap="round" marker-end="url(#edge-arrow-31)" pointer-events="none" /></g>
+<g class="edge"><title>ا → ن · 21.9%
+Top words · pair occurrences
+1. ان (275,081)
+2. جان (80,440)
+3. اندر (54,691)
+4. جهان (52,057)
+5. ایشان (35,695)
+6. میان (23,431)
+7. چنان (22,184)
+8. زان (21,479)
+9. انکه (20,407)
+10. خانه (19,284)</title><path d="M 951.4,1113.3 A 200,200 0 0 0 1090.8,980.1" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 951.4,1113.3 A 200,200 0 0 0 1090.8,980.1" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-0)" pointer-events="none" /></g>
+<g class="edge"><title>د → ر · 21.1%
+Top words · pair occurrences
+1. در (486,544)
+2. اندر (54,691)
+3. درد (21,573)
+4. درین (15,170)
+5. دریا (11,604)
+6. قدر (10,670)
+7. پدر (7,243)
+8. درون (6,645)
+9. دراز (4,824)
+10. درست (4,753)</title><path d="M 848.6,726.7 A 200,200 0 0 0 709.2,859.9" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 848.6,726.7 A 200,200 0 0 0 709.2,859.9" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-9)" pointer-events="none" /></g>
+<g class="edge"><title>ر → ا · 24.3%
+Top words · pair occurrences
+1. را (412,715)
+2. مرا (62,540)
+3. راه (37,553)
+4. ترا (24,827)
+5. راست (15,304)
+6. چرا (15,172)
+7. برای (12,257)
+8. راز (10,564)
+9. رای (9,264)
+10. شراب (8,178)</title><path d="M 706.7,971.4 A 200,200 0 0 0 839.9,1110.8" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 706.7,971.4 A 200,200 0 0 0 839.9,1110.8" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-11)" pointer-events="none" /></g>
+<g class="edge"><title>ن → د · 23.2%
+Top words · pair occurrences
+1. کند (62,948)
+2. اندر (54,691)
+3. چند (20,793)
+4. بنده (14,060)
+5. ندارد (13,386)
+6. کنند (12,384)
+7. بند (10,856)
+8. ماند (10,774)
+9. اند (9,992)
+10. میکند (9,631)</title><path d="M 1093.3,868.6 A 200,200 0 0 0 960.1,729.2" fill="none" stroke="transparent" stroke-width="22" pointer-events="stroke" /><path class="edge-line" d="M 1093.3,868.6 A 200,200 0 0 0 960.1,729.2" fill="none" stroke="#147a72" stroke-width="4" stroke-linecap="round" marker-end="url(#edge-arrow-28)" pointer-events="none" /></g>
+<text class="cycle-node" x="900.0" y="1120.0" text-anchor="middle" dominant-baseline="central">ا</text>
+<text class="node" x="1327.5" y="1273.9" text-anchor="middle" dominant-baseline="central">ب</text>
+<text class="node" x="1452.8" y="662.2" text-anchor="middle" dominant-baseline="central">پ</text>
+<text class="node" x="813.2" y="371.8" text-anchor="middle" dominant-baseline="central">ت</text>
+<text class="node" x="1265.2" y="1337.9" text-anchor="middle" dominant-baseline="central">ث</text>
+<text class="node" x="1193.5" y="1391.1" text-anchor="middle" dominant-baseline="central">ج</text>
+<text class="node" x="1071.5" y="392.2" text-anchor="middle" dominant-baseline="central">چ</text>
+<text class="node" x="1114.1" y="1432.0" text-anchor="middle" dominant-baseline="central">ح</text>
+<text class="node" x="1226.2" y="471.0" text-anchor="middle" dominant-baseline="central">خ</text>
+<text class="cycle-node" x="900.0" y="720.0" text-anchor="middle" dominant-baseline="central">د</text>
+<text class="node" x="1029.2" y="1459.8" text-anchor="middle" dominant-baseline="central">ذ</text>
+<text class="cycle-node" x="700.0" y="920.0" text-anchor="middle" dominant-baseline="central">ر</text>
+<text class="node" x="1489.2" y="1077.9" text-anchor="middle" dominant-baseline="central">ز</text>
+<text class="node" x="372.2" y="645.3" text-anchor="middle" dominant-baseline="central">ژ</text>
+<text class="node" x="674.4" y="225.7" text-anchor="middle" dominant-baseline="central">س</text>
+<text class="node" x="940.9" y="1473.5" text-anchor="middle" dominant-baseline="central">ش</text>
+<text class="node" x="676.6" y="612.6" text-anchor="middle" dominant-baseline="central">ص</text>
+<text class="node" x="851.6" y="1472.9" text-anchor="middle" dominant-baseline="central">ض</text>
+<text class="node" x="763.6" y="1458.0" text-anchor="middle" dominant-baseline="central">ط</text>
+<text class="node" x="483.6" y="974.8" text-anchor="middle" dominant-baseline="central">ظ</text>
+<text class="node" x="679.0" y="1429.1" text-anchor="middle" dominant-baseline="central">ع</text>
+<text class="node" x="331.5" y="1377.9" text-anchor="middle" dominant-baseline="central">غ</text>
+<text class="node" x="900.0" y="190.0" text-anchor="middle" dominant-baseline="central">ف</text>
+<text class="node" x="600.2" y="1387.1" text-anchor="middle" dominant-baseline="central">ق</text>
+<text class="node" x="265.4" y="1280.7" text-anchor="middle" dominant-baseline="central">ک</text>
+<text class="node" x="527.5" y="726.1" text-anchor="middle" dominant-baseline="central">گ</text>
+<text class="node" x="529.2" y="1332.9" text-anchor="middle" dominant-baseline="central">ل</text>
+<text class="node" x="467.7" y="1268.1" text-anchor="middle" dominant-baseline="central">م</text>
+<text class="cycle-node" x="1100.0" y="920.0" text-anchor="middle" dominant-baseline="central">ن</text>
+<text class="node" x="959.4" y="544.7" text-anchor="middle" dominant-baseline="central">و</text>
+<text class="node" x="417.5" y="1194.3" text-anchor="middle" dominant-baseline="central">ه</text>
+<text class="node" x="1333.3" y="882.1" text-anchor="middle" dominant-baseline="central">ی</text>
+</g>
+<g id="probability-legend">
+<path class="legend-arrow" d="M 400,1604.0 L 1376,1600.0 L 1376,1593.0 L 1400,1605 L 1376,1617.0 L 1376,1610.0 L 400,1606.0 Z" fill="#147a72" />
+<text class="footer" x="400" y="1645" text-anchor="start">13%</text>
+<text class="footer" x="1400" y="1645" text-anchor="end">43%</text>
+</g>
+</svg>

@@ -744,7 +744,7 @@ em {
   padding: 0.8rem 1rem;
   align-items: center;
   border-bottom: 1px solid var(--line);
-  grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
   gap: 0.75rem;
   text-decoration: none;
 }
