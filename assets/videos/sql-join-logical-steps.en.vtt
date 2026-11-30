@@ -1,0 +1,562 @@
+WEBVTT
+
+00:00.370 --> 00:02.990
+Hello, I'm Pejman. I hope you're doing well.
+
+00:03.120 --> 00:06.580
+Something has been on my mind for a while:
+
+00:06.580 --> 00:13.780
+in the data field, we learn a lot about joins
+
+00:13.780 --> 00:17.740
+and use them in many ways across different
+
+00:17.740 --> 00:24.020
+applications. They're among the most widely used
+SQL operators
+
+00:24.020 --> 00:26.640
+in relational databases.
+
+00:26.640 --> 00:30.070
+But what usually doesn't get discussed
+
+00:30.070 --> 00:36.010
+is what actually happens behind the scenes,
+logically.
+
+00:36.010 --> 00:40.590
+You surely know that joins let us display
+related rows from two
+
+00:40.590 --> 00:43.950
+tables side by side.
+
+00:43.950 --> 00:48.630
+That's the most common scenario, as shown in the
+diagram.
+
+00:48.630 --> 00:53.890
+But this is usually illustrated with a diagram
+like this:
+
+00:53.890 --> 00:57.910
+the Venn diagram you see here. With an INNER
+JOIN,
+
+00:57.910 --> 01:01.480
+only the intersection of the two tables is
+selected.
+
+01:01.480 --> 01:05.580
+With a LEFT OUTER JOIN, we get all rows from
+table A,
+
+01:05.580 --> 01:10.000
+plus the rows from table B that match table A.
+
+01:10.000 --> 01:12.820
+A RIGHT OUTER JOIN does exactly the reverse.
+
+01:12.820 --> 01:18.520
+A FULL OUTER JOIN displays all rows from both
+tables, whether they match or not.
+
+01:18.520 --> 01:21.560
+But what's actually happening behind the scenes?
+
+01:21.560 --> 01:26.440
+It's like logical query processing, which you've
+surely heard of:
+
+01:26.440 --> 01:30.000
+when a query runs, which stage does it start
+with?
+
+01:30.000 --> 01:32.200
+First FROM, then WHERE,
+
+01:32.200 --> 01:35.880
+then GROUP BY, and so on, until it finally
+displays
+
+01:35.880 --> 01:36.660
+the result.
+
+01:36.660 --> 01:40.060
+So, let's see what actually happens in a join.
+
+01:40.060 --> 01:43.300
+Consider two hypothetical tables, A and B.
+
+01:43.300 --> 01:45.360
+If I join these two tables,
+
+01:45.360 --> 01:49.800
+depending on the type of join I choose, which
+we'll review shortly,
+
+01:49.800 --> 01:51.960
+there may be three stages.
+
+01:51.960 --> 01:55.840
+In the first stage, we get a Cartesian product,
+
+01:55.840 --> 02:01.830
+where every row in table A is paired with every
+row in table B.
+
+02:01.830 --> 02:04.360
+The result of this stage
+
+02:04.360 --> 02:09.160
+has a row count equal to the number of rows in
+table A
+
+02:09.160 --> 02:12.200
+times the number of rows in table B.
+
+02:12.200 --> 02:17.180
+Here, that's two times two: four rows in the
+first stage's output.
+
+02:17.180 --> 02:20.300
+In the second stage, the join condition is
+checked.
+
+02:20.300 --> 02:25.380
+If the condition is satisfied, or evaluates to
+TRUE,
+
+02:25.380 --> 02:27.420
+that row is returned.
+
+02:27.420 --> 02:29.900
+In the third stage,
+
+02:29.900 --> 02:34.280
+rows that did not satisfy the join condition
+
+02:34.280 --> 02:35.840
+are added to the output.
+
+02:36.130 --> 02:39.690
+For example, if we set the join condition
+
+02:39.690 --> 02:43.630
+as shown on the arrow between stages one and
+two,
+
+02:43.630 --> 02:45.570
+to require matching IDs,
+
+02:45.570 --> 02:50.460
+then in stage two, two equals two evaluates to
+TRUE,
+
+02:50.460 --> 02:53.440
+and that row passes through to stage three.
+
+02:53.440 --> 02:55.980
+That's the indigo row you see here.
+
+02:55.980 --> 02:59.140
+But in stage three, because this is a LEFT OUTER
+JOIN,
+
+02:59.140 --> 03:03.060
+the other row, which did not satisfy the join
+condition,
+
+03:03.060 --> 03:06.380
+is also added to the output as the purple row
+
+03:06.380 --> 03:08.160
+and displayed.
+
+03:08.160 --> 03:11.100
+For a RIGHT JOIN, it's exactly the reverse.
+
+03:11.580 --> 03:14.680
+And for a FULL JOIN, rows from both tables
+
+03:14.680 --> 03:18.080
+that did not satisfy the join condition are
+displayed.
+
+03:18.210 --> 03:21.730
+So what we're seeing now
+
+03:21.730 --> 03:23.890
+is that a CROSS JOIN
+
+03:23.890 --> 03:27.550
+produces exactly the output of stage one.
+
+03:27.550 --> 03:32.830
+An INNER JOIN produces exactly the output
+through stage two.
+
+03:32.830 --> 03:37.090
+And any type of OUTER JOIN goes through the
+final stage.
+
+03:37.090 --> 03:40.770
+That's why a CROSS JOIN doesn't require a join
+condition:
+
+03:40.770 --> 03:45.330
+it never checks this condition, or predicate.
+
+03:45.330 --> 03:49.170
+But an INNER JOIN and a LEFT OUTER JOIN require
+one,
+
+03:49.170 --> 03:52.330
+because they need it for one of their stages.
+
+03:52.330 --> 03:56.650
+Now let's try this example in a PostgreSQL
+database.
+
+03:56.650 --> 03:59.350
+I have a table here.
+
+03:59.350 --> 04:03.380
+This is the language table,
+
+04:03.380 --> 04:08.470
+which has six rows:
+
+04:08.690 --> 04:11.750
+English, Italian, Chinese, and so on.
+
+04:12.100 --> 04:17.440
+If I CROSS JOIN this table with itself,
+
+04:19.360 --> 04:23.240
+the output it gives me,
+
+04:23.240 --> 04:25.800
+as we saw in the slides,
+
+04:25.800 --> 04:30.370
+comes from running through stage one of the
+join.
+
+04:30.370 --> 04:31.610
+It doesn't ask for a condition.
+
+04:31.610 --> 04:36.470
+And it should return six times six: 36 rows.
+
+04:36.470 --> 04:39.790
+It performs exactly the Cartesian product we
+discussed.
+
+04:39.790 --> 04:42.490
+It pairs English with every other language,
+
+04:43.210 --> 04:45.130
+then pairs Italian with every language,
+
+04:45.130 --> 04:47.030
+and keeps repeating this
+
+04:47.030 --> 04:50.870
+until all possible combinations are produced.
+
+04:50.870 --> 04:56.050
+If I rewrite this and change it to an INNER
+JOIN,
+
+04:56.050 --> 04:59.450
+first of all, running it as is returns an error,
+
+04:59.450 --> 05:02.370
+because it requires a condition.
+
+05:02.370 --> 05:05.170
+Specifying a condition is now mandatory.
+
+05:05.170 --> 05:07.550
+So I'll add the condition:
+
+05:07.550 --> 05:11.210
+the LanguageID values must be equal.
+
+05:11.210 --> 05:15.930
+What it does
+
+05:16.610 --> 05:20.630
+is take the output of stage one, the Cartesian
+product,
+
+05:20.630 --> 05:22.710
+and pass it into stage two.
+
+05:22.710 --> 05:26.390
+Only rows are displayed in the output
+
+05:26.390 --> 05:32.230
+for which the join condition, LanguageID equals
+LanguageID, holds true.
+
+05:32.230 --> 05:35.410
+In other words, the condition must evaluate to
+TRUE.
+
+05:35.410 --> 05:37.650
+So, out of those 36 rows,
+
+05:37.650 --> 05:40.530
+when English was paired with Italian,
+
+05:40.530 --> 05:44.530
+comparing LanguageID 1 with LanguageID 2
+
+05:45.430 --> 05:49.070
+evaluates to FALSE, and that row is removed in
+stage two.
+
+05:49.070 --> 05:53.910
+So this INNER JOIN runs through stage two,
+
+05:53.910 --> 05:55.890
+and its output is displayed.
+
+05:55.890 --> 06:01.350
+Now, if I changed this condition to 1 = 1,
+
+06:02.820 --> 06:04.760
+what it would return
+
+06:05.870 --> 06:09.070
+is exactly the same 36 rows as the CROSS JOIN.
+
+06:09.070 --> 06:12.410
+Why? Because 1 = 1 is always true.
+
+06:12.410 --> 06:14.230
+For all these rows, the condition evaluates to
+TRUE,
+
+06:14.230 --> 06:16.750
+so all 36 rows are returned unchanged.
+
+06:16.750 --> 06:18.730
+It's as if nothing was filtered out in stage
+two.
+
+06:18.730 --> 06:21.890
+And if I change this to 1 = 0,
+
+06:21.890 --> 06:24.490
+it returns no rows,
+
+06:24.490 --> 06:27.130
+because 1 = 0 is false for all these rows.
+
+06:27.130 --> 06:29.370
+It's a statement that's always false,
+
+06:29.370 --> 06:32.730
+so the output contains no rows.
+
+06:32.730 --> 06:34.570
+Now, if I take this
+
+06:37.580 --> 06:41.520
+and change it to a LEFT OUTER JOIN,
+
+06:41.520 --> 06:43.580
+keeping the same condition,
+
+06:43.580 --> 06:46.340
+leaving it as 1 = 0,
+
+06:46.340 --> 06:48.100
+here's what happens:
+
+06:48.100 --> 06:50.740
+the output of stage two, which we've reached
+here
+
+06:50.740 --> 06:53.060
+with the condition 1 = 0,
+
+06:53.060 --> 06:54.920
+is passed to stage three.
+
+06:54.920 --> 06:58.720
+It adds the rows that didn't satisfy the join
+condition
+
+06:58.720 --> 07:02.600
+but belong to the table I asked SQL
+
+07:02.600 --> 07:03.940
+to preserve.
+
+07:03.940 --> 07:05.760
+And that's exactly what happens here:
+
+07:05.760 --> 07:06.920
+from the table on the left,
+
+07:06.920 --> 07:11.440
+it adds all the rows to the output of stage two
+
+07:11.440 --> 07:12.400
+and displays them.
+
+07:12.400 --> 07:14.720
+All the rows we see in this result
+
+07:14.720 --> 07:18.360
+come from the output of the join's third stage.
+
+07:18.360 --> 07:19.900
+What we just saw together
+
+07:20.520 --> 07:24.520
+was a brief look at what's actually happening
+
+07:24.520 --> 07:25.520
+in SQL.
+
+07:26.140 --> 07:29.540
+It gives us a different perspective,
+
+07:29.540 --> 07:31.500
+much like logical query processing
+
+07:31.500 --> 07:32.800
+does for an entire query:
+
+07:32.800 --> 07:35.300
+how this logical execution order
+
+07:35.300 --> 07:37.200
+actually works within
+
+07:37.200 --> 07:38.820
+the join operator.
+
+07:38.820 --> 07:41.560
+The operations we described are logical.
+
+07:41.560 --> 07:43.500
+They're considered logical steps.
+
+07:43.500 --> 07:45.700
+Physically, or in actual execution,
+
+07:45.700 --> 07:47.640
+SQL might decide
+
+07:47.640 --> 07:49.800
+to use a particular operator
+
+07:49.800 --> 07:52.900
+and take its own execution path.
+
+07:52.900 --> 07:55.620
+But now we have a better understanding
+
+07:55.620 --> 07:56.880
+of what SQL is trying
+
+07:56.880 --> 07:59.020
+to return as its output,
+
+07:59.020 --> 08:01.520
+and how certain results
+
+08:01.520 --> 08:02.880
+get added
+
+08:02.880 --> 08:05.600
+or displayed here.
+
+08:05.600 --> 08:06.860
+We also saw that
+
+08:06.860 --> 08:08.480
+our joins don't necessarily have to
+
+08:08.480 --> 08:11.240
+use relationships between tables.
+
+08:11.240 --> 08:12.700
+Sometimes we can use a condition
+
+08:13.480 --> 08:14.720
+unrelated to those relationships,
+
+08:14.720 --> 08:16.720
+like 1 = 0 or 1 = 1,
+
+08:17.260 --> 08:19.200
+which can be useful in certain situations.
+
+08:19.200 --> 08:20.780
+There are scenarios where
+
+08:20.780 --> 08:22.900
+we don't necessarily use a foreign key
+
+08:22.900 --> 08:24.840
+or a relationship between tables at all.
+
+08:24.840 --> 08:26.760
+We may look at
+
+08:26.760 --> 08:28.240
+a few examples of those in the future.
+
+08:28.240 --> 08:30.200
+But so far, I've tried
+
+08:30.200 --> 08:33.140
+to explain the steps
+
+08:33.140 --> 08:35.300
+that actually happen in a join
+
+08:35.300 --> 08:36.380
+from a logical perspective.
+
+08:36.380 --> 08:38.940
+I hope this helps you.
+
+08:38.940 --> 08:40.720
+Sometimes it can help certain ideas
+
+08:40.720 --> 08:42.140
+fall into place,
+
+08:42.140 --> 08:44.620
+just as logical query processing helps clear up
+
+08:44.620 --> 08:45.760
+things in our minds:
+
+08:45.760 --> 08:48.960
+things where we didn't understand why
+
+08:48.960 --> 08:50.300
+they were happening.
+
+08:51.160 --> 08:52.900
+Understanding what
+
+08:52.900 --> 08:54.320
+actually happens in a join
+
+08:54.320 --> 08:55.760
+can help you in the same way.
+
+08:56.460 --> 08:57.360
+All the best!

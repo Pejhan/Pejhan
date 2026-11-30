@@ -3,6 +3,7 @@
 
 ## 📝 Blog
 
+- **[The logical steps behind SQL joins](https://www.linkedin.com/feed/update/urn:li:activity:7533148378063568896/)** — A video walkthrough of Cartesian products, join conditions, and how outer joins preserve unmatched rows, with examples in PostgreSQL.
 - **[Finding order where there seem to be None](https://www.linkedin.com/pulse/finding-order-where-seem-none-pezhman-aliabadi-gkqif)** — Use foreign-key relationships and recursive SQL to find the order for migrating data between related tables.
 - **[Six months with PostgreSQL, after years of SQL Server](https://www.linkedin.com/feed/update/urn:li:activity:7359684286637051905/)** — Observations on working with PostgreSQL after years in the SQL Server ecosystem, with a short comparison video.
 - **[Asterisk Risk ✨: Avoid using `*` in your SQL code](https://www.linkedin.com/pulse/asterisk-risk-avoid-using-you-sql-code-pezhman-aliabadi-kkggf)** — How schema changes can quietly break SQL Server views using `SELECT *`, and how explicit columns and schema binding help.
