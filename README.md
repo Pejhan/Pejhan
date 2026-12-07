@@ -3,6 +3,7 @@
 
 ## 📝 Blog
 
+- **[Learn SQL the Manga way!](https://pejhan.ir/blog/learn-sql-the-manga-way/)** — A look at The Manga Guide to Databases, where a princess, a servant, and a fairy help explain SQL and database concepts.
 - **[Ganjoor-LetterPrecedenceAnalysis](https://pejhan.github.io/Ganjoor-LetterPrecedenceAnalysis)** — Analyzes adjacent letters within normalized Persian words in the Ganjoor corpus. Each arrow points to a letter’s most frequent successor; thickness shows its probability or count.
 - **[The logical steps behind SQL joins](https://www.linkedin.com/feed/update/urn:li:activity:7533148378063568896/)** — A video walkthrough of Cartesian products, join conditions, and how outer joins preserve unmatched rows, with examples in PostgreSQL.
 - **[Finding order where there seem to be None](https://www.linkedin.com/pulse/finding-order-where-seem-none-pezhman-aliabadi-gkqif)** — Use foreign-key relationships and recursive SQL to find the order for migrating data between related tables.
