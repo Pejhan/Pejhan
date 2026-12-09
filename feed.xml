@@ -20,7 +20,8 @@ permalink: /feed.xml
     <id>{{ post_url | xml_escape }}</id>
     <published>{{ post.date | date_to_xmlschema }}</published>
     <updated>{{ post.date | date_to_xmlschema }}</updated>
-    <summary type="html">{{ post.description | markdownify | xml_escape }}</summary>
+    {% capture post_preview %}{% include post-preview.html post=post %}{% endcapture %}
+    <summary type="html">{{ post_preview | xml_escape }}</summary>
   </entry>
   {% endfor %}
 </feed>

@@ -1,5 +1,5 @@
 - title: "Ganjoor-LetterPrecedenceAnalysis"
-  description: "Analyzes adjacent letters within normalized Persian words in the Ganjoor corpus. Each arrow points to a letter’s most frequent successor; thickness shows its probability or count."
+  excerpt: "Analyzes adjacent letters within normalized Persian words in the Ganjoor corpus. Each arrow points to a letter’s most frequent successor; thickness shows its probability or count."
   date: 2026-11-30 14:41:00 +00:00
   external_url: "https://pejhan.github.io/Ganjoor-LetterPrecedenceAnalysis"
   image: "/assets/images/blog/ganjoor-letter-precedence-analysis/all-poems.svg"

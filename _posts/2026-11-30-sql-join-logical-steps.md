@@ -1,6 +1,5 @@
 ---
 title: "The logical steps behind SQL joins"
-description: "A video walkthrough of Cartesian products, ON conditions, and how outer joins preserve unmatched rows, with examples in PostgreSQL."
 date: "2026-11-30T12:42:12.458Z"
 tags: ["sql", "postgresql"]
 image: "/assets/images/blog/sql-join-logical-steps/cover.jpg"

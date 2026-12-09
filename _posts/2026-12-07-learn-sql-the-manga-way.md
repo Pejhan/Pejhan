@@ -1,6 +1,5 @@
 ---
 title: "Learn SQL the Manga way!"
-description: "A look at The Manga Guide to Databases, where a princess, a servant, and a fairy help explain SQL and database concepts."
 date: "2026-12-07T07:05:11.000+00:00"
 tags: ["sql", "databases", "manga"]
 image: "/assets/images/blog/learn-sql-the-manga-way/cover.png"

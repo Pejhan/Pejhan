@@ -1,6 +1,5 @@
 ---
 title: "Finding order where there seem to be None"
-description: "Finding the logical order for a data migration with foreign keys, system views, and a recursive SQL query."
 date: "2025-11-30T14:00:16.000+00:00"
 tags: ["sql-server","data-migration"]
 image: "/assets/images/blog/finding-order/cover.png"

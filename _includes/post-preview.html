@@ -1,0 +1,8 @@
+{%- assign preview_html = include.post.content | markdownify -%}
+{%- assign preview_paragraphs = preview_html | split: '<p>' -%}
+{%- if preview_paragraphs.size > 1 -%}
+  {%- assign preview_text = preview_paragraphs[1] | split: '</p>' | first -%}
+{%- else -%}
+  {%- assign preview_text = include.post.excerpt -%}
+{%- endif -%}
+{{- preview_text | strip_html | normalize_whitespace | truncatewords: 40 -}}

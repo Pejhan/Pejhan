@@ -22,15 +22,18 @@
     {% endif %}
     {% assign page_title = page.title | default: page_project.title | default: site.title %}
     {% assign page_description = page.description | default: page_project.description | default: site.description %}
+    {% if page.layout == 'post' %}
+    {% capture page_description %}{% include post-preview.html post=page %}{% endcapture %}
+    {% endif %}
     {% assign page_image = page.image | default: page_project.image %}
     {% assign page_image_alt = page.image_alt | default: page_project.image_alt | default: page_title %}
     <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
-    <meta name="description" content="{{ page_description | strip_html | normalize_whitespace | escape }}">
+    <meta name="description" content="{{ page_description | strip_html | normalize_whitespace | escape_once }}">
     <link rel="canonical" href="{{ page.url | absolute_url }}">
 
     <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
     <meta property="og:title" content="{{ page_title | escape }}">
-    <meta property="og:description" content="{{ page_description | strip_html | normalize_whitespace | escape }}">
+    <meta property="og:description" content="{{ page_description | strip_html | normalize_whitespace | escape_once }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
     <meta property="og:site_name" content="{{ site.title | escape }}">
     {% if page_image %}

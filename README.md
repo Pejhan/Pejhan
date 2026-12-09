@@ -26,3 +26,9 @@ I prefer
 
 [GitHub](https://github.com/pejhan) · [LinkedIn](https://www.linkedin.com/in/pejhan) · [Telegram](https://t.me/pejhan)
 
+## Publishing blog posts
+
+Add posts as `YYYY-MM-DD-short-title.md` in `_posts`, preserving the original title, article text, links, images, and image captions. Do not add a generated summary or subtitle to the article or its front matter.
+
+The homepage's latest three posts and the blog archive automatically preview the first paragraph of each article, shortened to 40 words when needed. The same preview supplies post metadata and feed summaries. Post pages show the title and article without an added summary. For external posts in `_data/external_posts.yml`, copy the destination page's first paragraph verbatim into `excerpt`; do not write a separate description.
+

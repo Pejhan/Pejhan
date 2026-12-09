@@ -6,7 +6,6 @@ layout: default
     <a class="back-link" href="{{ '/blog/' | relative_url }}">All posts</a>
     <p class="kicker">{% if page.tags.size > 0 %}{{ page.tags | join: ' · ' }}{% else %}Blog{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
-    {% if page.description %}<p class="post-deck">{{ page.description }}</p>{% endif %}
     <div class="post-meta">
       <span>Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></span>
       <span aria-hidden="true">·</span>

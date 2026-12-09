@@ -1,6 +1,5 @@
 ---
 title: "Asterisk Risk ✨: Avoid using '*' in your SQL code"
-description: "How SELECT * can hide a schema change in a SQL Server view, and how explicit columns and schema binding help."
 date: "2025-03-07T14:48:57.000+00:00"
 tags: ["sql-server","sql"]
 image: "/assets/images/blog/asterisk-risk/cover.png"

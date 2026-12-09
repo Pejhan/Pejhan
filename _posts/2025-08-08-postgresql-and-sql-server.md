@@ -1,6 +1,5 @@
 ---
 title: "Six months with PostgreSQL, after years of SQL Server"
-description: "Looking beyond the familiar database stack, and a short video on how PostgreSQL feels alongside SQL Server."
 date: "2025-08-08T20:37:50.224Z"
 tags: ["postgresql","sql-server"]
 image: "/assets/images/blog/postgresql-and-sql-server/cover.png"
